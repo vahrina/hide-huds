@@ -35,7 +35,9 @@ hud: `WBP_TopHud_C > WBP_HUD_RadialBars (WBP_HUD_RadialBars_C)`, one `WBP_Radial
 
 - attributes are `FGameplayAttributeData` structs, generic dump could not read their fields. *verify* `set.Health.CurrentValue` in phase 2
 - fallback: each bar's `Numeric_stat` text holds the value as 0-100 (seen `100`, `70`, `72`, ticking down live)
-- oxygen sits in the same `WBP_HUD_RadialBars` (`Overlay_Oxygen`), out of scope, so hide per bar, not the whole radial widget
+- oxygen: `WBP_HUD_RadialBars > Overlay_Oxygen` (plain `Overlay`), value `UWESurvivalAttributeSet.Oxygen` / `MaxOxygen`, its `TextBlock_Oxygen_Seconds` is seconds left, not a percentage
+- dark plate behind all bars: `WBP_HUD_RadialBars > Overlay_22 > T_Icon_ResourceBarsBackground` (`Image`)
+- confirmed live: `set.Health.CurrentValue` reads fine, pda open/close via `WBP_PDAScreen_C:IsActivated()` (pda screen only exists after first open, `Numeric_stat` flip covers before that)
 - game has its own thresholds (`UWELow*ThresholdPct = 25`, `UWEHigh*ThresholdPct = 75`), not used
 
 ## quickslots
