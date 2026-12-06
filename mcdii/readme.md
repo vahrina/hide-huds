@@ -13,11 +13,14 @@ the hotkey is `right alt`, if you want to change this please refer to [compiling
 ## requirements
 
 - [blueprint loader](https://www.nexusmods.com/minecraftdungeons2/mods/2)
-- to build: unreal engine 5.6.x, `retoc.exe` & `repak.exe` from [here](https://www.nexusmods.com/minecraftdungeons2/mods/2?tab=files&file_id=24)
+- to build: unreal engine 5.6.x from epic games, `retoc.exe` & `repak.exe` from [BlueprintModTemplate](https://www.nexusmods.com/minecraftdungeons2/mods/2)
 
 ## building
 
-run from `src/`:
+> [!CAUTION]
+> ever since the bulk rename ([`87a8d37`](https://github.com/vahrina/save-my-oled/commit/87a8d37)), compiling hasn't been successful - will work on it!
+
+place the `Tools` directory from `BlueprintModTemplate` -> `src`, then run from `src/`:
 
 ```sh
 python build_mod.py SaveMyOled --install
