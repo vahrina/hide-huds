@@ -17,10 +17,25 @@ the hotkey is `right alt`, if you want to change this please refer to [compiling
 
 ## building
 
-> [!CAUTION]
-> ever since the bulk rename ([`87a8d37`](https://github.com/vahrina/save-my-oled/commit/87a8d37)), compiling hasn't been successful - will work on it!
+place the `Tools` directory from `BlueprintModTemplate` -> `src`, which should look like this:
 
-place the `Tools` directory from `BlueprintModTemplate` -> `src`, then run from `src/`:
+```console
+mcdii/src/
+├── Dungeons
+│   ├── Content
+│   │   └── Mods
+│   │       └── SaveMyOled
+│   │           └── ModActor.uasset
+│   └── Dungeons.uproject
+├── Tools
+│   ├── repak.exe
+│   └── retoc.exe
+└── build_mod.py
+```
+
+> although including an `.exe` isn't the brightest idea, i'll leave them in an archive. compare hashes from the official download if worried, or replace them from your own download
+
+then run from `src`:
 
 ```sh
 python build_mod.py SaveMyOled --install
@@ -34,6 +49,7 @@ if the game or engine is somewhere else, f.e.:
 python build_mod.py SaveMyOled --install --game "D:/Games/Minecraft Dungeons II" --engine "X:/UE_5.6"
 ```
 
+> [!warning]
 > yes, windows paths use `\`, adjust it! looks ugly everywhere unfortunately
 
 you may also omit every given flag & manually copy the built output from `src/Build/SaveMyOled/` into  `Dungeons/Content/Paks/~mods`
