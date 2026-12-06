@@ -1,5 +1,7 @@
 ## what hides
 
+> for minecraft dungeons 2, default public version @ dec 1, 2026 - [build 26808837](https://steamdb.info/patchnotes/26808837/)/1.2.2.0_53772314:releases/r3h0:9c224210bddc8ed406d755ae868b497e9d72d11d
+
 all top-level widgets, meaning elements marked with `[top]` in the widget scan
 
 the visibility change is instant & not based on a timer, unlike a fading one from [other mods](https://github.com/vahrina/hide-huds)
