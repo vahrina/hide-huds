@@ -1,5 +1,5 @@
 {
-  "name": "HideHud",
+  "name": "SaveMyOled",
   "version_number": "0.1.2",
   "website_url": "",
   "description": "fade idle vanilla hud elements to fully transparent to mitigate oled burn in",

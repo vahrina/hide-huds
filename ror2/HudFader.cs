@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace HideHud
+namespace SaveMyOled
 {
     // handles every CanvasGroup. nested groups multiply alpha so each one gets desired / parent desired
     // shared containers like BarRoots follow the most visible child

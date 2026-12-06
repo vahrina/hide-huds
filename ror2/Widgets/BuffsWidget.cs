@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RoR2;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // buff row, only buff type and stacks count so long buffs dont keep it up
     internal sealed class BuffsWidget : PolledWidget

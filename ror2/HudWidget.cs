@@ -3,7 +3,7 @@ using BepInEx.Configuration;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud
+namespace SaveMyOled
 {
     // one piece of the hud that hides by itself, like hunkhud's DisplayMover
     // activity resets the timer, fades out when it runs out and CanHide() says ok

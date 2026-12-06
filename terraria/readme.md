@@ -16,7 +16,7 @@ full layer list in [ui_list.md](ui_list.md)
 
 ## building
 
-1. clone into `Documents\My Games\Terraria\tModLoader\ModSources\HideHud`
+1. clone into `Documents\My Games\Terraria\tModLoader\ModSources\SaveMyOled`
 2. start tModLoader once so it creates `ModSources\tModLoader.targets`
 3. either build in game (workshop > develop mods > build) or run `dotnet build` in the mod folder
 

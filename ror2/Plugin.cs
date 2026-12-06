@@ -1,14 +1,14 @@
 using BepInEx;
 using BepInEx.Logging;
 
-namespace HideHud
+namespace SaveMyOled
 {
     [BepInPlugin(PluginGUID, PluginName, PluginVersion)]
     [BepInDependency("com.bepis.bepinex.configurationmanager", BepInDependency.DependencyFlags.SoftDependency)]
     public class Plugin : BaseUnityPlugin
     {
         public const string PluginAuthor = "vah";
-        public const string PluginName = "HideHud";
+        public const string PluginName = "SaveMyOled";
         public const string PluginGUID = "com." + PluginAuthor + "." + PluginName;
         public const string PluginVersion = "0.1.2";
 

@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RoR2;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // stays up while health or shield isnt full, barrier and overcharge dont count
     internal sealed class HealthWidget : HudWidget

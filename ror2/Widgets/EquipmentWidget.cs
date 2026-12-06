@@ -4,7 +4,7 @@ using RoR2;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     internal sealed class EquipmentWidget : PolledWidget
     {

@@ -3,7 +3,7 @@ using RoR2.UI;
 using TMPro;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // objective panel, checks the text a few times a second
     internal sealed class ObjectivesWidget : PolledWidget

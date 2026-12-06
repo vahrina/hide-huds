@@ -26,7 +26,7 @@ to see everything, hold `LeftAlt` or open the scoreboard (both configurable)
 
 ## config
 
-you may configure it in your desired mod manager: `BepInEx/config/com.vah.HideHud.cfg`
+you may configure it in your desired mod manager: `BepInEx/config/com.vah.SaveMyOled.cfg`
 
 - `Enabled` turn the whole thing on or off
 - `IdleSeconds` how long before stuff fades (default 3)
@@ -57,6 +57,6 @@ dotnet build -c Release
 
 set `-p:RiskOfRain2Path=...` and `-p:MmhookPath=...` if your game or profile is somewhere else. dll ends up in `bin\Release`
 
-move the compiled binary & `manifest.json` into your `BepInEx` directory, e.g. `%AppData%\Thunderstore Mod Manager\DataFolder\RiskOfRain2\profiles\<your profile>\BepInEx\plugins\HideHud`
+move the compiled binary & `manifest.json` into your `BepInEx` directory, e.g. `%AppData%\Thunderstore Mod Manager\DataFolder\RiskOfRain2\profiles\<your profile>\BepInEx\plugins\SaveMyOled`
 
 the mod may not show up in the mod manager list, you can find it under the "Edit Config" tab regardless to adjust the values as desired

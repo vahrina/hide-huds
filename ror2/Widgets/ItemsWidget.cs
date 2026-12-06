@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RoR2;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // item bar, onInventoryChanged also fires for equipment charges so hash stacks to catch real changes
     internal sealed class ItemsWidget : HudWidget

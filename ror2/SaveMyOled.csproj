@@ -3,8 +3,8 @@
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <LangVersion>latest</LangVersion>
-    <AssemblyName>HideHud</AssemblyName>
-    <RootNamespace>HideHud</RootNamespace>
+    <AssemblyName>SaveMyOled</AssemblyName>
+    <RootNamespace>SaveMyOled</RootNamespace>
     <Version>1.0.0</Version>
     <DebugType>portable</DebugType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>

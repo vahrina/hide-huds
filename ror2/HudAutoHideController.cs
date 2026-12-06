@@ -3,7 +3,7 @@ using BepInEx.Configuration;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud
+namespace SaveMyOled
 {
     [DisallowMultipleComponent]
     internal sealed class HudAutoHideController : MonoBehaviour

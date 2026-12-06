@@ -7,7 +7,7 @@ src/Dungeons/Binaries/
 src/Dungeons/Content/*
 !src/Dungeons/Content/Mods/
 src/Dungeons/Content/Mods/*
-!src/Dungeons/Content/Mods/HideHud/
+!src/Dungeons/Content/Mods/SaveMyOled/
 src/Dungeons/Config/
 src/Tools/*.exe
 src/Tools/

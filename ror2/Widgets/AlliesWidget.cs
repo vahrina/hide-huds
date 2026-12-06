@@ -3,7 +3,7 @@ using RoR2;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // ally and drone cards, stays up while any ally is under 99% like hunkhud
     internal sealed class AlliesWidget : PolledWidget

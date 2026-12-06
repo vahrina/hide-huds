@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using RoR2;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // level and xp bar, buffs share the parent but hide separately
     internal sealed class ExperienceWidget : PolledWidget

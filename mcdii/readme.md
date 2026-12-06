@@ -20,20 +20,20 @@ the hotkey is `right alt`, if you want to change this please refer to [compiling
 run from `src/`:
 
 ```sh
-python build_mod.py HideHud --install
+python build_mod.py SaveMyOled --install
 ```
 
-running the above command will install it to the default location: `Dungeons/Content/Paks/~mods/HideHud`
+running the above command will install it to the default location: `Dungeons/Content/Paks/~mods/SaveMyOled`
 
 if the game or engine is somewhere else, f.e.:
 
 ```sh
-python build_mod.py HideHud --install --game "D:/Games/Minecraft Dungeons II" --engine "X:/UE_5.6"
+python build_mod.py SaveMyOled --install --game "D:/Games/Minecraft Dungeons II" --engine "X:/UE_5.6"
 ```
 
 > yes, windows paths use `\`, adjust it! looks ugly everywhere unfortunately
 
-you may also omit every given flag & manually copy the built output from `src/Build/HideHud/` into  `Dungeons/Content/Paks/~mods`
+you may also omit every given flag & manually copy the built output from `src/Build/SaveMyOled/` into  `Dungeons/Content/Paks/~mods`
 
 ## changing the keybind
 

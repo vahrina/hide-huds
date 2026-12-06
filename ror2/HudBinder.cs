@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud
+namespace SaveMyOled
 {
     internal static class HudBinder
     {

@@ -2,7 +2,7 @@ using RoR2;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud
+namespace SaveMyOled
 {
     // whatever the hud is looking at, reads from the hud target so spectating and mp clients work
     internal sealed class HudContext

@@ -8,9 +8,9 @@ using Terraria.GameInput;
 using Terraria.ModLoader;
 using Terraria.UI;
 
-namespace HideHud
+namespace SaveMyOled
 {
-    public class HideHud : Mod
+    public class SaveMyOled : Mod
     {
     }
 
@@ -24,7 +24,7 @@ namespace HideHud
         Stealth
     }
 
-    public class HideHudSystem : ModSystem
+    public class SaveMyOledSystem : ModSystem
     {
         // keep in sync with ui_list.md
         private static readonly Dictionary<string, HudPolicy> Policies = new()
@@ -50,13 +50,13 @@ namespace HideHud
                 if (layer?.Name == null || !Policies.TryGetValue(layer.Name, out var policy))
                     continue;
 
-                bool hud = HideHudPlayer.HudUp;
+                bool hud = SaveMyOledPlayer.HudUp;
                 bool show = policy switch
                 {
                     HudPolicy.Idle => hud,
                     HudPolicy.Map => hud || Main.mapStyle == 1,
-                    HudPolicy.Resource => HideHudPlayer.ResourceAlpha > 0.01f,
-                    HudPolicy.Hotbar => hud || HideHudPlayer.HotbarShowTimer > 0,
+                    HudPolicy.Resource => SaveMyOledPlayer.ResourceAlpha > 0.01f,
+                    HudPolicy.Hotbar => hud || SaveMyOledPlayer.HotbarShowTimer > 0,
                     HudPolicy.Flight => hud || FlightNotFull(),
                     HudPolicy.Stealth => StealthNotFull(),
                     _ => true
@@ -131,7 +131,7 @@ namespace HideHud
         }
     }
 
-    public class HideHudPlayer : ModPlayer
+    public class SaveMyOledPlayer : ModPlayer
     {
         public static bool HudUp = true;
         public static float ResourceAlpha = 1f;
@@ -220,7 +220,7 @@ namespace HideHud
     {
         public override bool PreDrawResourceDisplay(PlayerStatsSnapshot snapshot, IPlayerResourcesDisplaySet displaySet, bool drawingLife, ref Color textColor, out bool drawText)
         {
-            float a = HideHudPlayer.ResourceAlpha;
+            float a = SaveMyOledPlayer.ResourceAlpha;
             if (a <= 0.01f)
             {
                 drawText = false;
@@ -234,7 +234,7 @@ namespace HideHud
 
         public override bool PreDrawResource(ResourceOverlayDrawContext context)
         {
-            float a = HideHudPlayer.ResourceAlpha;
+            float a = SaveMyOledPlayer.ResourceAlpha;
             if (a <= 0.01f)
                 return false;
             if (a >= 0.99f || context.texture == null)

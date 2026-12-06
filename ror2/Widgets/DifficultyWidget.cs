@@ -4,7 +4,7 @@ using RoR2;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // timer, difficulty, stage and artifacts. objectives live in the same panel but have their own widget
     // timer ticks dont count or it would never hide

@@ -1,7 +1,7 @@
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud
+namespace SaveMyOled
 {
     // version label isnt part of the hud and respawns on scene change so just poll it
     internal static class VersionLabelHider

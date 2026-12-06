@@ -1,2 +1,2 @@
-displayName = hide-hud
+displayName = Save My Oled
 author = vah

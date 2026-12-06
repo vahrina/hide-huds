@@ -4,7 +4,7 @@ using RoR2.Skills;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // skills plus the sprint and inventory hints, stays up until every skill is off cooldown
     internal sealed class SkillsWidget : HudWidget

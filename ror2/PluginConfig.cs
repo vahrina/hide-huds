@@ -1,7 +1,7 @@
 using BepInEx.Configuration;
 using UnityEngine;
 
-namespace HideHud
+namespace SaveMyOled
 {
     internal static class PluginConfig
     {

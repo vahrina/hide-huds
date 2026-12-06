@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using RoR2;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // gold, void and lunar coins top left
     internal sealed class MoneyWidget : PolledWidget

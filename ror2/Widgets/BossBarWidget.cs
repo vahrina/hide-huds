@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using RoR2.UI;
 using UnityEngine;
 
-namespace HideHud.Widgets
+namespace SaveMyOled.Widgets
 {
     // boss bar, the controller toggles its own container so fade the controller and read its ui fields
     internal sealed class BossBarWidget : PolledWidget
