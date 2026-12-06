@@ -1,0 +1,65 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>SaveMyOled</AssemblyName>
+    <RootNamespace>SaveMyOled</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <Optimize>true</Optimize>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <!-- override with -p:GameDir=... -->
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">c:\Program Files (x86)\Steam\steamapps\common\Escape from Duckov</GameDir>
+    <ModDeployDir>$(GameDir)\Duckov_Data\Mods\SaveMyOled</ModDeployDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="TeamSoda.Duckov.Core">
+      <HintPath>$(GameDir)\Duckov_Data\Managed\TeamSoda.Duckov.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameDir)\Duckov_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>$(GameDir)\Duckov_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(GameDir)\Duckov_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(GameDir)\Duckov_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="info.ini">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <!-- copies dll + info.ini into Duckov_Data\Mods\SaveMyOled after build -->
+  <Target Name="DeployMod" AfterTargets="Build">
+    <MakeDir Directories="$(ModDeployDir)" Condition="Exists('$(GameDir)\Duckov_Data')" />
+    <Copy
+      SourceFiles="$(TargetPath);$(OutputPath)info.ini"
+      DestinationFolder="$(ModDeployDir)"
+      SkipUnchangedFiles="true"
+      Condition="Exists('$(GameDir)\Duckov_Data')" />
+    <Message
+      Importance="high"
+      Text="Deployed SaveMyOled to $(ModDeployDir)"
+      Condition="Exists('$(GameDir)\Duckov_Data')" />
+  </Target>
+
+</Project>
